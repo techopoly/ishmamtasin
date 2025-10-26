@@ -1,0 +1,154 @@
+.header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo Styles */
+.logo {
+  flex-shrink: 0;
+}
+
+.logoLink {
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.logoLink:hover {
+  transform: translateY(-1px);
+}
+
+.logoText {
+  /* font-size: 1.3rem;
+  font-weight: 600;
+  color: #2c3e50;
+  letter-spacing: 0.5px;
+  background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; */
+}
+.logoText {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #304255;
+  letter-spacing: 0.5px;
+  /* border-left: 3px solid #3498db; */
+  padding-left: 12px;
+}
+
+.logoText {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #000000;
+  letter-spacing: 0.5px;
+}
+
+
+
+/* Navigation Styles */
+.nav {
+  flex: 1;
+  margin-left: 40px;
+}
+
+.navList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end;
+}
+
+.navLink {
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  color: #333;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.navLink:hover {
+  background-color: #f5f5f5;
+  color: #0066cc;
+}
+
+.navLink.active {
+  background-color: #e3f2fd;
+  color: #0066cc;
+  font-weight: 600;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 968px) {
+  .container {
+    flex-direction: column;
+    gap: 15px;
+    padding: 0 15px;
+  }
+
+  .nav {
+    margin-left: 0;
+  }
+
+  .navList {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .navLink {
+    font-size: 0.85rem;
+    padding: 6px 10px;
+  }
+
+  .logoText {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navList {
+    gap: 8px;
+  }
+
+  .navLink {
+    font-size: 0.8rem;
+    padding: 5px 8px;
+  }
+
+  .logoText {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    gap: 12px;
+  }
+
+  .logoText {
+    font-size: 1rem;
+    text-align: center;
+  }
+}

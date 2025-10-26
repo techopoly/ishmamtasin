@@ -1,0 +1,458 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 90%;
+}
+
+.researchPage {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', sans-serif;
+  color: #222;
+  line-height: 1.2;
+  margin-top: 20px;
+}
+
+.introSection {
+  margin: 40px 0 60px 0;
+}
+
+.pageTitle {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0 0 24px 0;
+  color: #1a1a1a;
+  border-bottom: 3px solid #3498db;
+  padding-bottom: 12px;
+}
+
+.introText {
+  font-size: .9rem;
+  color: #111111;
+  line-height: 1.3;
+  margin: 0; 
+}
+
+.researchCard {
+  width: 90%;
+  margin: 0 auto 50px auto;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.cardTitle {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 0 0 24px 0;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.cardContent {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.textContent {
+  flex: 2;
+  text-align: justify;
+}
+
+.description {
+  font-size: 0.9rem;
+  color: #333;
+  line-height: 1.2;
+  margin: 0 0 24px 0;
+}
+
+.publicationsSection {
+  margin-top: 24px;
+}
+
+.publicationsTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+  color: #1a1a1a;
+}
+
+.publicationsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.publicationItem {
+  font-size: 0.8rem;
+  color: #090909;
+  margin-bottom: 8px;
+  padding-left: 16px;
+  position: relative;
+  line-height: 1.2;
+}
+
+.publicationItem::before {
+  content: "•";
+  color: #3498db;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.imageContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.imageContainer {
+  margin: 0;
+  padding: 0;
+}
+
+.researchImage {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
+.imageCaption {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: #666;
+  text-align: center;
+  font-style: italic;
+  line-height: 1.2;
+}
+
+/* Add these new styles to your existing CSS */
+
+/* Publications Button */
+.publicationsButton {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(52, 152, 219, 0.3);
+}
+
+.publicationsButton:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.4);
+}
+
+.publicationsButton:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(52, 152, 219, 0.3);
+}
+
+/* Modal Styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modalContent {
+  background-color: white;
+  border-radius: 12px;
+  max-width: 800px;
+  width: 100%;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 30px 0 30px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+}
+
+.modalTitle {
+  font-size: 1.5rem;
+  color: #1a1a1a;
+  margin: 0;
+  font-weight: 600;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  color: #666;
+  cursor: pointer;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.closeButton:hover {
+  background-color: #f0f0f0;
+  color: #000;
+}
+
+.modalBody {
+  padding: 0 30px 30px 30px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.publicationCategory {
+  margin-bottom: 30px;
+}
+
+.categoryTitle {
+  font-size: 1.1rem;
+  color: #2c3e50;
+  margin: 0 0 12px 0;
+  font-weight: 600;
+  border-bottom: 1px solid #3498db;
+  padding-bottom: 6px;
+}
+
+.modalPublicationsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.modalPublicationItem {
+  font-size: 0.85rem;
+  color: #333;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+  line-height: 1.4;
+  text-align: justify;
+}
+
+.modalPublicationItem::before {
+  content: "•";
+  color: #3498db;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+/* Mobile Responsiveness for Modal */
+@media (max-width: 768px) {
+  .modalOverlay {
+    padding: 10px;
+  }
+  
+  .modalContent {
+    max-height: 90vh;
+  }
+  
+  .modalHeader {
+    padding: 20px 20px 0 20px;
+  }
+  
+  .modalTitle {
+    font-size: 1.3rem;
+  }
+  
+  .modalBody {
+    padding: 0 20px 20px 20px;
+  }
+  
+  .publicationsButton {
+    font-size: 0.85rem;
+    padding: 10px 20px;
+  }
+  
+  .categoryTitle {
+    font-size: 1rem;
+  }
+  
+  .modalPublicationItem {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .modalHeader {
+    padding: 15px 15px 0 15px;
+  }
+  
+  .modalBody {
+    padding: 0 15px 15px 15px;
+  }
+  
+  .modalTitle {
+    font-size: 1.2rem;
+  }
+  
+  .publicationsButton {
+    font-size: 0.8rem;
+    padding: 8px 16px;
+  }
+}
+
+
+/* Mobile Responsiveness */
+@media (max-width: 968px) {
+  .researchCard {
+    width: 95%;
+    padding: 30px;
+  }
+
+  .cardContent {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .imageContent {
+    flex-direction: row;
+    gap: 16px;
+    justify-content: center;
+  }
+
+  .imageContainer {
+    max-width: 200px;
+  }
+
+  .researchImage {
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .researchCard {
+    width: 100%;
+    padding: 24px;
+    margin-bottom: 40px;
+  }
+
+  .pageTitle {
+    font-size: 1.5rem; /* Updated to match your smaller font approach */
+    line-height: 1.2; /* Added consistent line-height */
+  }
+
+  .cardTitle {
+    font-size: 1.1rem; /* Updated to match your smaller font approach */
+    line-height: 1.2; /* Added consistent line-height */
+  }
+
+  .introText {
+    font-size: 0.85rem; /* Updated to match your smaller font approach */
+    line-height: 1.3; /* Consistent with desktop */
+  }
+
+  .description {
+    font-size: 0.8rem; /* Updated to match your smaller font approach */
+    line-height: 1.2; /* Consistent with desktop */
+  }
+
+  .publicationsTitle {
+    font-size: 0.9rem; /* Added mobile sizing */
+    line-height: 1.2; /* Added consistent line-height */
+  }
+
+  .publicationItem {
+    font-size: 0.75rem; /* Updated to match your smaller font approach */
+    line-height: 1.2; /* Consistent with desktop */
+  }
+
+  .imageContent {
+    flex-direction: column;
+  }
+
+  .imageContainer {
+    max-width: 100%;
+  }
+
+  .researchImage {
+    max-width: 100%;
+  }
+
+  .imageCaption {
+    font-size: 0.7rem; /* Updated to match your smaller font approach */
+    line-height: 1.2; /* Consistent with desktop */
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  .introSection {
+    margin: 30px 0 40px 0;
+  }
+
+  .researchCard {
+    padding: 20px;
+  }
+
+  .cardContent {
+    gap: 20px;
+  }
+
+  .pageTitle {
+    font-size: 1.3rem; /* Further reduced for small screens */
+    line-height: 1.2; /* Consistent line-height */
+  }
+
+  .cardTitle {
+    font-size: 1rem; /* Further reduced for small screens */
+    line-height: 1.2; /* Consistent line-height */
+  }
+
+  .introText {
+    font-size: 0.8rem; /* Further reduced for small screens */
+    line-height: 1.3; /* Consistent with desktop */
+  }
+
+  .description {
+    font-size: 0.75rem; /* Further reduced for small screens */
+    line-height: 1.2; /* Consistent with desktop */
+  }
+
+  .publicationsTitle {
+    font-size: 0.85rem; /* Further reduced for small screens */
+    line-height: 1.2; /* Consistent line-height */
+  }
+
+  .publicationItem {
+    font-size: 0.7rem; /* Further reduced for small screens */
+    line-height: 1.2; /* Consistent with desktop */
+  }
+
+  .imageCaption {
+    font-size: 0.65rem; /* Further reduced for small screens */
+    line-height: 1.2; /* Consistent with desktop */
+  }
+}
